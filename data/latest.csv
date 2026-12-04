@@ -1,10 +1,7 @@
 date,ticker,close,volume,score,vol_ratio,dollar_vol,chg_pct,next_tick_pct,max_size,repeat_10d,where,reasons
-2026-12-01,CNNA,0.0004,16266214.0,112.1,229.7,6506,-89.7,25,0,0,🟢 Near 30d low (base),🔁 2 straight days of 3x+ volume
-2026-12-01,GZIC,0.0003,19959000.0,81.9,299.0,5988,200.0,33,0,0,🔴 Near 30d high (extended),📈 Closed at high of day | ⚠️ Already up 100%+ today — may be late
-2026-12-01,ASII,0.0001,65100000.0,62.7,12.8,6510,0.0,100,600,2,🔴 Near 30d high (extended),"🔁 3 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 2x in last 10 days"
-2026-12-01,RMSL,0.0007,27243613.0,53.3,12.0,19071,-22.2,14,229,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-01,PWDY,0.0009,20148002.0,50.5,8.1,18133,-18.2,11,43,0,🟢 Near 30d low (base),"🔁 2 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-01,EVHO,0.00055,12879442.0,37.3,5.0,7084,-8.3,18,141,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-01,IBGR,0.00045,9651005.0,37.0,5.4,4343,-25.0,22,434,4,🟢 Near 30d low (base),🔁 2 straight days of 3x+ volume | 🔂 Flagged 4x in last 10 days
-2026-12-01,LIVG,0.0002,257779644.0,36.1,12.2,51556,100.0,50,0,1,🔴 Near 30d high (extended),🔁 2 straight days of 3x+ volume | 🔂 Flagged 1x in last 10 days
-2026-12-01,GNIS,0.0004,30019574.0,33.8,5.2,12008,0.0,25,25,0,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?)"
+2026-12-03,ASII,0.0003,361404570.0,85.9,13.9,108421,0.0,33,690,3,🔴 Near 30d high (extended),"🔁 5 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 3x in last 10 days"
+2026-12-03,CBTC,0.0004,35244670.0,57.8,19.5,14098,-42.9,25,30,1,🟢 Near 30d low (base),🔁 2 straight days of 3x+ volume | 🔂 Flagged 1x in last 10 days
+2026-12-03,KOAN,0.0001,345436921.0,54.1,6.7,34544,0.0,100,439,2,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 2x in last 10 days"
+2026-12-03,PWDY,0.0009,21547436.0,50.7,8.1,19393,0.0,11,1125,1,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 1x in last 10 days"
+2026-12-03,ALST,0.0003,10250001.0,41.1,7.8,3075,0.0,33,0,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
+2026-12-03,ICBU,0.00034,9414800.0,36.7,5.6,3201,-24.4,29,102,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
