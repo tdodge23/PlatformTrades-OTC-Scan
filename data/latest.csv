@@ -1,7 +1,4 @@
 date,ticker,close,volume,score,vol_ratio,dollar_vol,chg_pct,next_tick_pct,max_size,repeat_10d,where,reasons
-2026-12-03,ASII,0.0003,361404570.0,85.9,13.9,108421,0.0,33,690,3,🔴 Near 30d high (extended),"🔁 5 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 3x in last 10 days"
-2026-12-03,CBTC,0.0004,35244670.0,57.8,19.5,14098,-42.9,25,30,1,🟢 Near 30d low (base),🔁 2 straight days of 3x+ volume | 🔂 Flagged 1x in last 10 days
-2026-12-03,KOAN,0.0001,345436921.0,54.1,6.7,34544,0.0,100,439,2,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 2x in last 10 days"
-2026-12-03,PWDY,0.0009,21547436.0,50.7,8.1,19393,0.0,11,1125,1,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 1x in last 10 days"
-2026-12-03,ALST,0.0003,10250001.0,41.1,7.8,3075,0.0,33,0,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-03,ICBU,0.00034,9414800.0,36.7,5.6,3201,-24.4,29,102,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
+2026-12-04,MJNA,0.0001,124454357.0,55.1,5.8,12445,0.0,100,515,3,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 3x in last 10 days"
+2026-12-04,ALST,0.0004,8509600.0,26.1,5.2,3404,33.3,25,9,1,🟡 Mid-range,🔁 2 straight days of 3x+ volume | 📈 Closed at high of day | 🔂 Flagged 1x in last 10 days
+2026-12-04,CIMG,0.0005,5019153.0,17.1,6.1,2510,25.0,20,50,0,🟢 Near 30d low (base),
