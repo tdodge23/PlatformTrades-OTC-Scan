@@ -1,6 +1,5 @@
 date,ticker,close,volume,score,vol_ratio,dollar_vol,chg_pct,next_tick_pct,max_size,repeat_10d,where,reasons
-2026-12-08,HBRM,0.0001,30165901.0,73.0,23.8,3017,0.0,100,33,0,🔴 Near 30d high (extended),"🔁 2 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day"
-2026-12-08,PWDY,0.0008,30272983.0,60.2,10.1,24218,-11.1,12,312,2,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 2x in last 10 days"
-2026-12-08,GNIS,0.0003,42831043.0,58.4,7.4,12849,0.0,33,82,2,🟢 Near 30d low (base),"🔁 2 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 2x in last 10 days"
-2026-12-08,BLEG,0.001,6956556.0,39.0,5.9,6957,-9.1,10,32,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-08,AITX,0.0001,1726015239.0,28.8,7.3,172602,-50.0,100,8769,0,🟢 Near 30d low (base),
+2026-12-09,VGID,0.0002,59367400.0,58.5,5.1,11873,0.0,50,1187,1,🟡 Mid-range,"🔁 5 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 1x in last 10 days"
+2026-12-09,GBUX,0.0003,78221964.0,46.5,10.8,23467,0.0,33,204,0,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?)"
+2026-12-09,VPER,0.0002,40177710.0,36.3,11.9,8036,100.0,50,107,1,🟡 Mid-range,📈 Closed at high of day | 🔂 Flagged 1x in last 10 days
+2026-12-09,QUTX,0.0004,179015785.0,28.0,7.9,71606,-33.3,25,4878,0,🟢 Near 30d low (base),
