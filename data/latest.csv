@@ -1,4 +1,5 @@
 date,ticker,close,volume,score,vol_ratio,dollar_vol,chg_pct,next_tick_pct,max_size,repeat_10d,where,reasons
-2026-12-11,LBRG,0.0009,54265674.0,64.7,11.6,48839,-10.0,11,1154,2,🟡 Mid-range,"🔁 2 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 2x in last 10 days"
-2026-12-11,IGEX,0.0003,40332314.0,32.2,14.4,12100,-25.0,33,44,0,🟡 Mid-range,
-2026-12-11,LIVG,0.0001,141144657.0,19.0,5.1,14114,-50.0,100,167,1,🟡 Mid-range,🔂 Flagged 1x in last 10 days
+2026-12-14,GRGUF,0.0006,4317500.0,120.1,959.4,2590,-40.0,17,0,0,🟢 Near 30d low (base),💤 Dormant ticker waking up
+2026-12-14,GAHC,0.0003,85349756.0,85.1,212.8,25605,200.0,33,0,0,🔴 Near 30d high (extended),📈 Closed at high of day | ⚠️ Already up 100%+ today — may be late
+2026-12-14,GBUX,0.0002,80491936.0,31.5,8.7,16098,-31.0,50,375,1,🟢 Near 30d low (base),🔂 Flagged 1x in last 10 days
+2026-12-14,BLSP,0.0002,13616064.0,11.5,5.7,2723,-33.3,50,24,0,🟡 Mid-range,
