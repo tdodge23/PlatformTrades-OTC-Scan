@@ -1,5 +1,8 @@
 date,ticker,close,volume,score,vol_ratio,dollar_vol,chg_pct,next_tick_pct,max_size,repeat_10d,where,reasons
-2026-12-14,GRGUF,0.0006,4317500.0,120.1,959.4,2590,-40.0,17,0,0,🟢 Near 30d low (base),💤 Dormant ticker waking up
-2026-12-14,GAHC,0.0003,85349756.0,85.1,212.8,25605,200.0,33,0,0,🔴 Near 30d high (extended),📈 Closed at high of day | ⚠️ Already up 100%+ today — may be late
-2026-12-14,GBUX,0.0002,80491936.0,31.5,8.7,16098,-31.0,50,375,1,🟢 Near 30d low (base),🔂 Flagged 1x in last 10 days
-2026-12-14,BLSP,0.0002,13616064.0,11.5,5.7,2723,-33.3,50,24,0,🟡 Mid-range,
+2026-12-15,CBIH,0.0001,50986956.0,126.5,85.6,5099,0.0,100,10,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
+2026-12-15,HRAL,0.0004,26690000.0,108.2,103.4,10676,33.3,25,9,0,🟡 Mid-range,🔁 2 straight days of 3x+ volume
+2026-12-15,EHVVF,0.0004,17551405.0,70.0,21.4,7021,0.0,25,1,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
+2026-12-15,OPTI,0.0009,109233740.0,56.3,11.7,98310,-55.0,11,7289,0,🟢 Near 30d low (base),🔁 5 straight days of 3x+ volume
+2026-12-15,KITL,0.0007,10485354.0,50.4,11.5,7340,0.0,14,37,0,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day"
+2026-12-15,EVSV,0.0004,34117947.0,41.4,8.8,13647,0.0,25,48,0,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?)"
+2026-12-15,ATDS,0.0001,42959132.0,33.2,6.0,4296,0.0,100,83,0,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?)"
