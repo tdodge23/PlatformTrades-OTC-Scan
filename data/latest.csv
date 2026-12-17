@@ -1,8 +1,6 @@
 date,ticker,close,volume,score,vol_ratio,dollar_vol,chg_pct,next_tick_pct,max_size,repeat_10d,where,reasons
-2026-12-15,CBIH,0.0001,50986956.0,126.5,85.6,5099,0.0,100,10,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-15,HRAL,0.0004,26690000.0,108.2,103.4,10676,33.3,25,9,0,🟡 Mid-range,🔁 2 straight days of 3x+ volume
-2026-12-15,EHVVF,0.0004,17551405.0,70.0,21.4,7021,0.0,25,1,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-15,OPTI,0.0009,109233740.0,56.3,11.7,98310,-55.0,11,7289,0,🟢 Near 30d low (base),🔁 5 straight days of 3x+ volume
-2026-12-15,KITL,0.0007,10485354.0,50.4,11.5,7340,0.0,14,37,0,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day"
-2026-12-15,EVSV,0.0004,34117947.0,41.4,8.8,13647,0.0,25,48,0,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-15,ATDS,0.0001,42959132.0,33.2,6.0,4296,0.0,100,83,0,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?)"
+2026-12-16,RMRK,0.0004,112338098.0,92.0,30.3,44935,0.0,25,5,1,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 1x in last 10 days"
+2026-12-16,JMJN,0.0002,58918702.0,88.1,37.4,11784,-33.3,50,43,1,🟢 Near 30d low (base),🔂 Flagged 1x in last 10 days
+2026-12-16,HRAL,0.0003,24570272.0,65.2,21.4,7371,-25.0,33,34,1,🟢 Near 30d low (base),🔁 3 straight days of 3x+ volume | 🔂 Flagged 1x in last 10 days
+2026-12-16,CBIH,0.0001,31459781.0,63.2,13.8,3146,0.0,100,10,1,🟢 Near 30d low (base),"🔁 2 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 1x in last 10 days"
+2026-12-16,GAHC,0.0003,32126435.0,22.4,9.8,9638,50.0,33,28,1,🔴 Near 30d high (extended),🔂 Flagged 1x in last 10 days
