@@ -1,3 +1,8 @@
 date,ticker,close,volume,score,vol_ratio,dollar_vol,chg_pct,next_tick_pct,max_size,repeat_10d,where,reasons
-2026-12-18,KPTIQ,0.001,6704912.0,132.1,259.1,6705,-85.7,10,169,0,🟢 Near 30d low (base),💤 Dormant ticker waking up | 🔁 3 straight days of 3x+ volume
-2026-12-18,KITL,0.0007,9308845.0,55.1,6.5,6516,0.0,14,652,2,🟡 Mid-range,"🔁 2 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day | 🔂 Flagged 2x in last 10 days"
+2026-12-21,GZIC,0.0003,58102672.0,104.2,65.5,17431,100.0,33,0,0,🔴 Near 30d high (extended),📈 Closed at high of day
+2026-12-21,VAYK,0.0003,16363529.0,83.9,41.2,4909,-25.0,33,14,0,🟡 Mid-range,
+2026-12-21,NICH,0.0006,16767873.0,76.4,24.2,10061,20.0,17,0,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
+2026-12-21,KITL,0.0007,13462292.0,70.5,8.8,9424,0.0,14,664,3,🟡 Mid-range,"🔁 3 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day | 🔂 Flagged 3x in last 10 days"
+2026-12-21,LVVV,0.0003,9009096.0,46.6,13.2,2703,0.0,33,9,0,🔴 Near 30d high (extended),"🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day"
+2026-12-21,FRTG,0.0002,50405023.0,41.6,6.8,10081,0.0,50,100,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
+2026-12-21,RGBP,0.0001,28972536.0,31.2,5.4,2897,0.0,100,13,0,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?)"
