@@ -1,6 +1,3 @@
 date,ticker,close,volume,score,vol_ratio,dollar_vol,chg_pct,next_tick_pct,max_size,repeat_10d,where,reasons
-2026-12-23,ELRA,0.0002,29136000.0,131.8,77.3,5827,0.0,50,38,0,🟢 Near 30d low (base),"🔁 2 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-23,MSMY,0.0007,3992877.0,120.2,117.4,2795,0.0,14,0,0,🔴 Near 30d high (extended),"🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day"
-2026-12-23,IGEX,0.0004,152059896.0,110.5,46.8,60824,33.3,25,75,1,🟡 Mid-range,📈 Closed at high of day | 🔂 Flagged 1x in last 10 days
-2026-12-23,ICBU,0.00025,22787239.0,50.2,11.7,5697,-19.4,40,41,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-23,AAGC,0.0004,19336997.0,38.1,5.3,7735,14.3,25,90,0,🟡 Mid-range,"🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day"
+2026-12-24,SHMN,0.0007,5053000.0,35.7,15.0,3537,27.3,14,118,0,🟡 Mid-range,🔁 2 straight days of 3x+ volume
+2026-12-24,XTRM,0.0002,77911965.0,29.2,10.1,15582,100.0,50,0,0,🟡 Mid-range,🔁 2 straight days of 3x+ volume
