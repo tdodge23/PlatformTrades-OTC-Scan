@@ -1,13 +1,7 @@
 date,ticker,close,volume,score,vol_ratio,dollar_vol,chg_pct,next_tick_pct,max_size,repeat_10d,where,reasons
-2026-12-29,MDMP,0.0009,4567540.0,126.1,64.6,4111,12.5,11,1,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-29,GGSM,0.0001,158003121.0,56.4,11.2,15800,0.0,100,18,1,🟡 Mid-range,"🔁 2 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 1x in last 10 days"
-2026-12-29,CYIO,0.0003,81946480.0,53.9,21.9,24584,-40.0,33,101,0,🟢 Near 30d low (base),
-2026-12-29,ITOX,0.0006,17128768.0,49.6,8.3,10277,-14.3,17,248,1,🟡 Mid-range,"🔁 2 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 1x in last 10 days"
-2026-12-29,VXIT,0.0003,28981895.0,48.8,5.5,8695,13.2,33,510,1,🟡 Mid-range,"🔁 2 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day | 🔂 Flagged 1x in last 10 days"
-2026-12-29,SNWR,0.0003,16923058.0,45.7,12.1,5077,0.0,33,20,0,🔴 Near 30d high (extended),"🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day"
-2026-12-29,IBGR,0.00025,41142123.0,43.3,7.6,10286,-16.7,40,308,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-29,BIEL,0.0002,163097786.0,39.8,14.6,32620,-33.3,50,156,0,🟡 Mid-range,🔁 2 straight days of 3x+ volume
-2026-12-29,TSPG,0.0007,4512750.0,38.4,6.5,3159,-22.2,14,30,0,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?)"
-2026-12-29,MASN,0.00015,143868754.0,27.8,6.6,21580,-25.0,67,5,0,🟢 Near 30d low (base),📈 Closed at high of day
-2026-12-29,GAHC,0.00015,38038530.0,27.4,7.8,5706,50.0,67,63,2,🟡 Mid-range,🔂 Flagged 2x in last 10 days
-2026-12-29,NBND,0.0005,364240632.0,25.7,8.2,182120,66.7,20,56,0,🟡 Mid-range,
+2026-12-30,XALL,0.00015,35240000.0,73.4,15.9,5286,0.0,67,196,0,🟡 Mid-range,"🔁 4 straight days of 3x+ volume | 🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day"
+2026-12-30,VXIT,0.0002,96449208.0,61.0,15.8,19290,-33.3,50,869,2,🟢 Near 30d low (base),🔁 3 straight days of 3x+ volume | 🔂 Flagged 2x in last 10 days
+2026-12-30,ICBU,0.0003,21187705.0,53.0,10.5,6356,-11.8,33,55,1,🟢 Near 30d low (base),"🧲 Heavy volume, price barely moved (accumulation?) | 🔂 Flagged 1x in last 10 days"
+2026-12-30,WLAN,0.0005,18690262.0,36.4,6.8,9345,0.0,20,1,0,🔴 Near 30d high (extended),"🧲 Heavy volume, price barely moved (accumulation?) | 📈 Closed at high of day"
+2026-12-30,GAHC,0.0002,40975687.0,30.9,6.7,8195,33.3,50,63,2,🟡 Mid-range,🔁 2 straight days of 3x+ volume | 🔂 Flagged 2x in last 10 days
+2026-12-30,BLQC,0.0004,7067140.0,20.6,5.2,2827,-33.3,25,130,1,🟢 Near 30d low (base),🔂 Flagged 1x in last 10 days
